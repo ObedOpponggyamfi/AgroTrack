@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">AgroTrack</string>
+  <color name="soil">#5E4634</color><color name="ink">#14261B</color><color name="white">#FFFFFF</color><color name="leaf">#16703A</color>
+  <style name="App" parent="@android:style/Theme.Material.Light.NoActionBar">
+    <item name="android:colorPrimary">@color/leaf</item><item name="android:colorPrimaryDark">@color/white</item>
+    <item name="android:colorAccent">@color/leaf</item><item name="android:statusBarColor">@color/white</item><item name="android:windowLightStatusBar">true</item>
+    <item name="android:navigationBarColor">@color/ink</item><item name="android:windowBackground">@color/white</item>
+  </style>
+</resources>
